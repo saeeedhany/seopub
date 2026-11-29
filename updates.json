@@ -3,9 +3,9 @@
     "seopub@extension": {
       "updates": [
         {
-          "version": "0.0.16",
-          "update_link": "https://saeeedhany.github.io/seopub/files/seopub-0.0.16.xpi",
-          "update_hash": "sha256:2b19d8884aecee926b37ad0def9d724e96b0951d7d0e9ce0463efd83659b0f4a"
+          "version": "0.0.17",
+          "update_link": "https://saeeedhany.github.io/seopub/files/seopub-0.0.17.xpi",
+          "update_hash": "sha256:9e2ef0ac7ed46e4eaa8949148426137596f99d22fe976e80fa05095e5e8f9a83"
         }
       ]
     }
