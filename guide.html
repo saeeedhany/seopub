@@ -463,6 +463,7 @@ footer {
       <li><span class="ui ar">فحص الفهرسة الآن</span>: queues index checks now.</li>
       <li><span class="ui ar">تشغيل هذا المتجر من حسابي</span>: makes you the runner of the panel's store (see Roles).</li>
       <li><span class="ui ar">تجهيز شيت الرفع</span>: prepares the store tabs in the upload sheet, refreshes their colours and writer views, and gives every writer access. Existing rows are never moved or changed; a tab with old headers is first copied to a hidden backup.</li>
+      <li><span class="ui ar">تطبيق الصلاحيات</span>: locks the sheets to the roles in <span class="ui ar">الفريق</span>. Data center tabs and the published history tabs can be edited by managers only. The store tabs in the upload sheet can be edited by managers and writers, but the product ID, the current name and the header row are for managers only. Every doc in the store docs folders is opened to anyone with the link as an editor. It also runs by itself within five minutes whenever the team or the tabs change, and every menu item refuses to run for anyone who is not a manager.</li>
     </ol>
     <p>Queued work starts within 5 minutes.</p>
   </section>
@@ -558,7 +559,8 @@ footer {
       <li><strong>Start with <span class="ui ar">سجل التشغيل</span>.</strong> Every scheduled and queued run is there with its result and message.</li>
       <li><strong>"Another operation is running" or a store busy message.</strong> A long step is running for that store. Wait a minute and try again.</li>
       <li><strong>The panel says the preview is older than an hour, or the choices changed.</strong> Run <span class="ui ar">معاينة دفعة</span> again.</li>
-      <li><strong>A writer cannot edit a doc.</strong> Check they accepted the invitation with the same Google account that is in <span class="ui ar">الفريق</span>, then run <span class="ui ar">تجهيز شيت الرفع</span> again.</li>
+      <li><strong>A writer cannot edit a doc.</strong> Docs are open to anyone with the link, so check the link is the one in the row. If it still fails, run <span class="ui ar">تطبيق الصلاحيات</span> and read <span class="ui ar">سجل التشغيل</span> for docs it could not open.</li>
+      <li><strong>A writer cannot edit the upload sheet.</strong> Only the Google accounts listed in <span class="ui ar">الفريق</span> as كاتب or مدير can edit it. Add each account the writer uses as its own row with the role كاتب.</li>
       <li><strong>A writer's view is empty.</strong> Their name in <span class="ui ar">الفريق</span> differs from the <span class="ui ar">الكاتب</span> column. Make them identical and run <span class="ui ar">تجهيز شيت الرفع</span>.</li>
       <li><strong>Ready rows are not checked within seconds.</strong> The store's runner has not run <span class="ui ar">تشغيل هذا المتجر من حسابي</span> since the instant check was added. Until they do, the hourly sync still checks them.</li>
       <li><strong>Nothing comes from Search Console.</strong> Check <code>gsc_property</code> matches a property listed on the panel, and that the runner's account can see it.</li>
